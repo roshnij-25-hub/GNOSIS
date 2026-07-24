@@ -1,0 +1,9 @@
+.env
+gnosis.db
+storage/syllabi/*
+storage/answers/*
+!storage/syllabi/.gitkeep
+!storage/answers/.gitkeep
+__pycache__/
+venv/
+*.pyc
